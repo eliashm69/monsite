@@ -1,0 +1,4 @@
+
+[build]
+  # Indique à Netlify que le code de fonction se trouve dans ce dossier
+  functions = "netlify/functions"
